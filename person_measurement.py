@@ -1,27 +1,3 @@
-"""
-person_measurement.py
----------------------
-Modul deteksi manusia (OpenCV HOG Person Detector) dan pengukuran individu 3D
-menggunakan Stereo Camera (jarak, tinggi, lebar, dan evaluasi panjang/ketebalan).
-
-Teknologi deteksi yang digunakan:
-- OpenCV HOG + Linear SVM (`cv2.HOGDescriptor_getDefaultPeopleDetector()`)
-  tanpa model deep learning (YOLO/TensorFlow/PyTorch).
-
-Catatan ilmiah keterbatasan pengukuran dari 1 sudut pandang kamera:
-- Jarak (Z)     : diukur langsung dari median disparitas area inti tubuh (torso).
-- Tinggi (Y)    : diukur dari rentang koordinat 3D vertikal segmen tubuh (atau proyeksi
-                  kedalaman bounding box jika titik kaki/kepala minim tekstur).
-- Lebar (X)     : diukur dari rentang koordinat 3D horizontal segmen tubuh pada kedalaman subjek.
-- Panjang (Z)   : pada satu sudut pandang kamera stereo (misal tampak depan), sisi belakang
-                  tubuh tertutup oleh tubuh sendiri (self-occlusion). Oleh karena itu,
-                  ketebalan/panjang tubuh penuh arah depan-belakang TIDAK dapat diukur secara
-                  akurat tanpa kamera sudut tambahan. Program ini TIDAK mengarang angka palsu
-                  dan hanya melaporkan status keterbatasan beserta variasi kedalaman permukaan
-                  depan yang terlihat.
-
-Dapat dijalankan langsung: `python person_measurement.py`
-"""
 
 from __future__ import annotations
 
