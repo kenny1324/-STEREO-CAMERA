@@ -1,18 +1,4 @@
-"""
-main.py
--------
-Program utama proyek praktikum Pengolahan Citra dan Visi Komputer (PCV):
-STEREO CAMERA
 
-Menyatukan empat persyaratan utama praktikum:
-1. Kalibrasi Stereo Camera menggunakan checkerboard.
-2. Pengukuran jarak, tinggi, panjang (beserta keterbatasannya), dan lebar seseorang.
-3. Tampilan nilai FPS program secara langsung (real-time).
-4. Perbandingan pengukuran Stereo Camera dengan Single Camera
-   (mendukung pembanding pengukuran manual meteran serta grafik Matplotlib).
-
-Jalankan dengan: `python main.py`
-"""
 
 from __future__ import annotations
 
