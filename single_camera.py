@@ -1,20 +1,4 @@
-"""
-single_camera.py
-----------------
-Modul pengukuran individu menggunakan Single Camera (1 kamera / monokular)
-dengan OpenCV HOG Person Detector dan model kamera lubang jarum (pinhole).
 
-Perbedaan mendasar terhadap Stereo Camera:
-- Single Camera hanya memiliki 1 sudut pandang (2D) sehingga mengalami ambiguitas
-  skala (scale ambiguity). Untuk menghitung jarak (Z), kamera tunggal MEMERLUKAN
-  asumsi tinggi badan nyata (misal 1.70 m):
-      Z_single = (fy * tinggi_asumsi) / tinggi_bbox_piksel
-- Karena tinggi badan diasumsikan, Single Camera tidak dapat mengukur tinggi dan
-  jarak secara independen sekaligus, serta tidak memiliki peta kedalaman 3D
-  untuk menghitung panjang/ketebalan tubuh (sumbu Z) maupun segmentasi kedalaman.
-
-Dapat dijalankan langsung: `python single_camera.py`
-"""
 
 from __future__ import annotations
 
