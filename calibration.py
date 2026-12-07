@@ -1,19 +1,4 @@
-"""
-calibration.py
---------------
-Modul kalibrasi Stereo Camera menggunakan pola papan catur (checkerboard).
 
-Fitur:
-1. Mendeteksi sudut dalam (inner corners) checkerboard pada kedua kamera secara real-time.
-2. Menghitung parameter intrinsik masing-masing kamera (K_left, dist_left, K_right, dist_right).
-3. Menghitung parameter ekstrinsik stereo (R, T, E, F) serta matriks rektifikasi
-   (R1, R2, P1, P2, Q) dan baseline dalam meter.
-4. Menyimpan hasil kalibrasi ke `calibration_data/stereo_calibration.npz` lalu
-   memverifikasi bahwa file berhasil disimpan dan dapat dimuat kembali.
-5. Menampilkan ringkasan hasil kalibrasi dan preview garis epipolar rektifikasi.
-
-Dapat dijalankan langsung: `python calibration.py`
-"""
 
 from __future__ import annotations
 
