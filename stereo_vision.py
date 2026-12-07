@@ -1,18 +1,4 @@
-"""
-stereo_vision.py
-----------------
-Modul pemrosesan Stereo Vision menggunakan parameter hasil kalibrasi:
-1. Memuat parameter kalibrasi dari `calibration_data/stereo_calibration.npz`.
-2. Melakukan rektifikasi citra kiri dan kanan agar sejajar pada garis epipolar.
-3. Menghitung peta disparitas (Disparity Map) menggunakan algoritma StereoSGBM.
-4. Merekonstruksi koordinat 3D (X, Y, Z) dalam satuan meter via matriks Q.
 
-Rumus dasar kedalaman stereo:
-    Z = (f * B) / d
-dengan f = panjang fokus (piksel), B = baseline (meter), d = disparitas (piksel).
-
-Dapat dijalankan langsung: `python stereo_vision.py`
-"""
 
 from __future__ import annotations
 
