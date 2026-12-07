@@ -1,19 +1,4 @@
-"""
-camera.py
----------
-Modul pengelolaan kamera Stereo Camera secara langsung (Live Camera).
 
-Modul ini dirancang agar mudah disesuaikan dengan berbagai jenis Stereo Camera
-yang tersedia di laboratorium setelah model kameranya diketahui:
-1. "dual_index"   : Stereo Camera muncul sebagai 2 perangkat kamera terpisah di Windows.
-2. "side_by_side" : Stereo Camera muncul sebagai 1 perangkat UVC dengan gambar kiri-kanan gabungan.
-3. "top_bottom"   : Stereo Camera muncul sebagai 1 perangkat UVC dengan gambar atas-bawah gabungan.
-4. "custom_sdk"   : Template untuk kamera yang wajib memakai SDK khusus pabrikan
-                    (misalnya Intel RealSense, Stereolabs ZED, atau OAK-D).
-
-File ini juga dapat dijalankan langsung (`python camera.py`) untuk memindai
-indeks kamera yang terhubung dan menguji tampilan live kiri-kanan beserta FPS.
-"""
 
 from __future__ import annotations
 
