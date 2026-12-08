@@ -132,7 +132,7 @@ Menampilkan evaluasi langsung antara pengukuran **Stereo Camera**, **Single Came
 Rekaman layar lengkap demonstrasi seluruh alur program secara *live* di laboratorium tersimpan di folder `dokumentasi/`:
 
 - [Video Demonstrasi Keseluruhan Live (`Akses File di Google Drive
-`)](dokumentasi/https://drive.google.com/file/d/14makCCYlPPxFEYDi4CARFefaP3AWjWtS/view?usp=sharing)
+`)](https://drive.google.com/file/d/14makCCYlPPxFEYDi4CARFefaP3AWjWtS/view?usp=sharing)
 
 ---
 
