@@ -129,7 +129,7 @@ Menampilkan evaluasi langsung antara pengukuran **Stereo Camera**, **Single Came
 ![Demonstrasi Menu 6 - Perbandingan Stereo vs Single Camera](dokumentasi/Screenshot%202026-12-06%20175628.png)
 
 ### 5. Video Demonstrasi Keseluruhan Live
-Rekaman layar lengkap demonstrasi seluruh alur program secara *live* di laboratorium tersimpan di folder `dokumentasi/`:
+Rekaman layar lengkap demonstrasi seluruh alur program secara *live* di laboratorium didrive:
 
 - [Video Demonstrasi Keseluruhan Live (`Akses File di Google Drive
 `)](https://drive.google.com/file/d/14makCCYlPPxFEYDi4CARFefaP3AWjWtS/view?usp=sharing)
