@@ -131,7 +131,8 @@ Menampilkan evaluasi langsung antara pengukuran **Stereo Camera**, **Single Came
 ### 5. Video Demonstrasi Keseluruhan Live
 Rekaman layar lengkap demonstrasi seluruh alur program secara *live* di laboratorium tersimpan di folder `dokumentasi/`:
 
-- [Video Demonstrasi Keseluruhan Live (`Screen Recording 2026-12-06 180136.mp4`)](dokumentasi/Screen%20Recording%202026-12-06%20180136.mp4)
+- [Video Demonstrasi Keseluruhan Live (`Akses File di Google Drive
+`)](dokumentasi/https://drive.google.com/file/d/14makCCYlPPxFEYDi4CARFefaP3AWjWtS/view?usp=sharing)
 
 ---
 
